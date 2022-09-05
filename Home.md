@@ -1,3 +1,5 @@
+
+***
 # More Advancements Mod
 
 Is a mod that adds new advancements to Minecraft in order to challenge you through our the game!
@@ -15,3 +17,6 @@ Is a mod that adds new advancements to Minecraft in order to challenge you throu
 5. The End
 6. Aquatic Adventure
 7. Eclectic
+
+Cheers,
+ParDeus
