@@ -1,13 +1,10 @@
 
 ***
-# More Advancements Mod
+# More Advancements Mod - Challenge Yourself!
 
 Is a mod that adds new advancements to Minecraft in order to challenge you through our the game!
 
 ***
-
-### Challenge Your Self!
-
 - More than 50 Advancements
 
 1. Story
