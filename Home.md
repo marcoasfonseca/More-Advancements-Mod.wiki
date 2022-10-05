@@ -9,7 +9,7 @@ Is a mod that adds new advancements to Minecraft in order to challenge you throu
 
 1. [Minecraft Tab](https://github.com/marcoasfonseca/More-Advancements-Mod/wiki/Story)
 2. Husbandry Tab
-3. Advanture Tab
+3. Adventure Tab
 4. Nether Tab
 5. The End Tab
 6. Aquatic Adventure Tab
