@@ -7,13 +7,13 @@ Is a mod that adds new advancements to Minecraft in order to challenge you throu
 ***
 - More than 50 Advancements
 
-1. [Story](https://github.com/marcoasfonseca/More-Advancements-Mod/wiki/Story)
-2. Husbandry
-3. Advanture
-4. Nether
-5. The End
-6. Aquatic Adventure
-7. Eclectic
+1. [Minecraft Tab](https://github.com/marcoasfonseca/More-Advancements-Mod/wiki/Story)
+2. Husbandry Tab
+3. Advanture Tab
+4. Nether Tab
+5. The End Tab
+6. Aquatic Adventure Tab
+7. Eclectic Tab
 
 Cheers,
 ParDeus
