@@ -7,7 +7,7 @@ Is a mod that adds new advancements to Minecraft in order to challenge you throu
 ***
 - More than 50 Advancements
 
-1. Story
+1. Minecraft
 2. Husbandry
 3. Advanture
 4. Nether
