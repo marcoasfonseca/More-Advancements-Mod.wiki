@@ -17,4 +17,4 @@
 | Totem of Undying | Challenge | **Feeling Sick** | Kill an Evoker. | Haunted House! | - | 1.1.0 |
 | Zombie Head | Challenge | **Going Undercover!** | They Didn't See That Coming! | Good Hunt! | - | 1.2.0 - NOT RELEASED YET! |
 | Creeper Head | Challenge | **KABUM!** | Revenge is a Dish Best Served Cold. | Good Hunt! | - | 1.2.0 - NOT RELEASED YET! |
-| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | Kill the Warden using a Netherite Axe enchanted with Silk Touch | 1.2.0 - NOT RELEASED YET! |
+| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | - | 1.2.0 - NOT RELEASED YET! |
