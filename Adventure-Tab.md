@@ -10,7 +10,7 @@
 | Skeleton Skull | Challenge | **Good Hunt!** | Collect all Mob Heads. | Monster Hunter | Have each of these 4 mob heads: *Skeleton Skull *Wither Skeleton Skull *Zombie Head *Creeper Head  | - | 1.1.0 |
 | Emerald Block | Challenge | **Everyone Gets a Deal!** | Trade With All Professions. | What a Deal! | Trade with each of thease 14 villager professions: *Armorer *Butcher *Cartographer *Cleric *Farmer *Fisherman *Fletcher *Leatherworker *Librarian *Mason *Shepherd *Toolsmith *Weaponsmith *Wandering Trader | - | 1.1.0 |
 | Cauldron | Goal | **Chills!** | Find a Witch Hut. | Adventure | - | - | 1.1.0 |
-| Splash Poison Potion | Challenge | **Fair Fight!** | Give to a Witch a Taste of Her Own Medicine! | Chills! | Kill a Witch using potions. _Note: You only have to use a potion in the last hit to get this advancement. | - | 1.1.0 |
+| Splash Poison Potion | Challenge | **Fair Fight!** | Give to a Witch a Taste of Her Own Medicine! | Chills! | Kill a Witch using potions. Note: You only have to use a potion in the last hit to get this advancement. | - | 1.1.0 |
 | Recovery Compass | Challenge | **So Much Work For Nothing!?** | Defeat the Warden. | It Spreads | - | - | 1.1.0 |
 | Scaffolding | Goal | **Top of the World** | Place Scaffolding to the World Limit. | Adventure | - | - | 1.1.0 |
 | Paiting | Goal | **Haunted House!** | Follow the Woodland exploration map and find the Mansion. | Adventure | - | - | 1.1.0 |
