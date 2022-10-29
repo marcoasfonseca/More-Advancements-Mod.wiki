@@ -24,4 +24,5 @@
 | Turtle Egg | Task | **Everyone Needs Some Love.** | Breed Two Turtles. | Aquatic Adventure | - | - | 1.0.0 |
 | Scute | Task | **They Grow Up So Fast!** | See a Baby Turtle Grow Up and Changing it's Scute. | Everyone Needs Some Love. | Get a Turtle Scute. | - | 1.0.0 |
 | Turtle Shell | Challenge | **Fashion!** | Craft a Turtle Helmet. | They Grow Up So Fast! | - | - | 1.0.0 |
-| Turtle Shell | Challenge | **Fashion!** | Craft a Turtle Helmet. | They Grow Up So Fast! | - | - | 1.0.0 |
+| Guardian Head | Challenge | **-** | - | Too Thorny to Make Sushi | - | - | 1.2.0 - NOT RELEASED YET! |
+| Elder Guardian Head | Challenge | **-** | - | Is there a Bigger one!? | - | - | 1.2.0 - NOT RELEASED YET! |
