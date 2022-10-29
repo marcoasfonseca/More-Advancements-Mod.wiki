@@ -13,8 +13,8 @@
 | Heart of the Sea | Task | **So Much Power!** | Get a heart of the Sea. | Who left this here? | - | - | 1.0.0 |
 | Conduit | Goal | **The True Sea Power** | Place and activate a conduit. | So Much Power! | - | - | 1.0.0 |
 | Prismarine Brick | Task | **Atlantis!?** | Follow the ocean exploration map and find an Ocean Monument! | Aquatic Adventure | - | - | 1.0.0 |
-| Guardian Head | Task | **Too Thorny to Make Sushi** | Kill a Guardian. | Atlantis!? | - | - | 1.0.0 |
-| Elder Guardian Head | Goal | **Is there a Bigger one!?** | Kill an Elder Guardian. | Too Thorny to Make Sushi | - | - | 1.0.0 |
+| Guardian Spawn Egg | Task | **Too Thorny to Make Sushi** | Kill a Guardian. | Atlantis!? | - | - | 1.0.0 |
+| Elder Guardian Spawn Egg | Goal | **Is there a Bigger one!?** | Kill an Elder Guardian. | Too Thorny to Make Sushi | - | - | 1.0.0 |
 | Sponge | Goal | **Sponges!** | Find a sponge in the Monument. | Atlantis!? | - | - | 1.0.0 |
 | Goal Block | Goal | **It's mine! Mine!** | Find and loot all the treasure in the Ocean Monument! | Atlantis!? | Collect all the 9 gold blocks hidden in the Ocean Monument. | - | 1.0.0 |
 | Sea Pickle | Task | **Ecological lights** | Use a Sea Pickle to Light Up the Sea Bottom. | Aquatic Adventure | Place a Sea Pickle in the bottom of the sea. | - | 1.0.0 |
@@ -23,4 +23,5 @@
 | Wooden Sword | Task | **WHY?** | WHAT KIND OF PERSON DOES THAT!? | Aquatic Adventure | Kill a Dolphin. | - | 1.0.0 |
 | Turtle Egg | Task | **Everyone Needs Some Love.** | Breed Two Turtles. | Aquatic Adventure | - | - | 1.0.0 |
 | Scute | Task | **They Grow Up So Fast!** | See a Baby Turtle Grow Up and Changing it's Scute. | Everyone Needs Some Love. | Get a Turtle Scute. | - | 1.0.0 |
+| Turtle Shell | Challenge | **Fashion!** | Craft a Turtle Helmet. | They Grow Up So Fast! | - | - | 1.0.0 |
 | Turtle Shell | Challenge | **Fashion!** | Craft a Turtle Helmet. | They Grow Up So Fast! | - | - | 1.0.0 |
