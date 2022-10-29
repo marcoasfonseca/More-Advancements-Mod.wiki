@@ -12,4 +12,4 @@
 | Pot | Goal | **Just a Little Detail** | Adorn Your House with a Flower Pot. | Husbandry | Place a Flower Pot | - | 1.1.0 |
 | Golden Carrot | Goal | **Artificial Selection** | Breed a Mule From a Horse and a Donkey. | The Parrots and The Bats | - | - | 1.1.0 |
 | Goat Horn | Challenge | **-** | - | Whatever Floats Your Goat! | - | - | 1.2.0 - NOT RELEASED YET! |
-| Cake | Challenge | **-** | - | The Lie | - | - | 1.2.0 - NOT RELEASED YET! |
+| Cake | Challenge | **You May Need a Diet!** | Eat 100 cake slices. | The Lie | - | 200 points of XP and 5 detox juices | 1.2.0 - NOT RELEASED YET! |
