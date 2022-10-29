@@ -11,5 +11,8 @@
 | White Wool | Challenge | **Rainbow Collection** | Gather all 16 colors of wool. | New Look | - | - | 1.1.0 |
 | Pot | Goal | **Just a Little Detail** | Adorn Your House with a Flower Pot. | Husbandry | Place a Flower Pot | - | 1.1.0 |
 | Golden Carrot | Goal | **Artificial Selection** | Breed a Mule From a Horse and a Donkey. | The Parrots and The Bats | - | - | 1.1.0 |
+| Rabbit Foot | Task | **The End Justifies the Means!** | Get a Rabbit Foot to Have Some Luck. | Husbandry | - | - | 1.2.0 - NOT RELEASED YET! |
+| Rabbit Foot | Challenge | **Just to Be Sure!** | I Don't Even Know What to Say. | Getting Some Luck! | Get 5 Rabbit Feet. | - | 1.2.0 - NOT RELEASED YET! |
+| Name Tag | Goal | **Am I Too Hungry!?** | Rename a Rabbit as "Toast" | Getting Some Luck! | Use a Name Tag to Name a Rabbit as "Toast". | - | 1.2.0 - NOT RELEASED YET! |
 | Goat Horn | Challenge | **Horn All The Way!** | Get all 8 different Goat Horns. | Whatever Floats Your Goat! | - | 800pts of XP | 1.2.0 - NOT RELEASED YET! |
 | Cake | Challenge | **You May Need a Diet!** | Eat 100 Cake Slices. | The Lie | - | 200pts of XP and 5 detox juices | 1.2.0 - NOT RELEASED YET! |
