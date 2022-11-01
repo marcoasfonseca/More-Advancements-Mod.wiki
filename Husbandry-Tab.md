@@ -16,4 +16,4 @@
 | Rabbit Foot | Challenge | **Just to Be Sure!** | I Don't Even Know What to Say. | Getting Some Luck! | Get 5 Rabbit Feet. | - | 1.2.0 |
 | Name Tag | Goal | **Am I Too Hungry!?** | Rename a Rabbit as "Toast" | Getting Some Luck! | Use a Name Tag to Name a Rabbit as "Toast". | - | 1.2.0 |
 | Goat Horn | Challenge | **Horn All The Way!** | Get all 8 different Goat Horns. | Whatever Floats Your Goat! | - | 800pts of XP | 1.2.0 |
-| Enchanted Netherite Hoe | Challenge | **Conflicting Priorities** | Enchant a netherite hoe with all top enchantments. | Serious Dedication | - | 500pts of XP | 1.2.0 |
+| Enchanted Netherite Hoe | Challenge | **Conflicting Priorities** | Enchant a netherite hoe with all top enchantments. | Serious Dedication | Echant a Netherite hoe with following enchantments at max level: *Mending *Unbreaking *Silk Touch *Efficiency | 500pts of XP | 1.2.0 |
