@@ -12,7 +12,8 @@
 | Chest | Task | **Who left this here?** | Find a Buried Treasure. | Ahoy! | - | - | 1.0.0 |
 | Heart of the Sea | Task | **So Much Power!** | Get a heart of the Sea. | Who left this here? | - | - | 1.0.0 |
 | Conduit | Goal | **The True Sea Power** | Place and activate a conduit. | So Much Power! | - | - | 1.0.0 |
-| Prismarine Brick | Task | **Atlantis!?** | Follow the ocean exploration map and find an Ocean Monument! | Aquatic Adventure | - | - | 1.0.0 |
+| Filled Map | Task | **You Better Get a Boat!** | Get an Ocean Exploration Map Trading With a Villager. | Aquatic Adventure | - | - | 1.2.0 - NOT RELEASED YET! |
+| Prismarine Brick | Task | **Atlantis!?** | Follow the ocean exploration map and find an Ocean Monument! | You Better Get a Boat! | - | - | 1.0.0 |
 | Guardian Spawn Egg | Task | **Too Thorny to Make Sushi** | Kill a Guardian. | Atlantis!? | - | - | 1.0.0 |
 | Elder Guardian Spawn Egg | Goal | **Is there a Bigger one!?** | Kill an Elder Guardian. | Too Thorny to Make Sushi | - | - | 1.0.0 |
 | Sponge | Goal | **Sponges!** | Find a sponge in the Monument. | Atlantis!? | - | - | 1.0.0 |
