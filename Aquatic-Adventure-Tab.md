@@ -1,6 +1,6 @@
 # Aquatic Adventure Advancements
 
-- 19 Advancement Added
+- 22 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
