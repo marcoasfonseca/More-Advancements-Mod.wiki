@@ -1,6 +1,6 @@
 # Minecraft Advancements
 
-- 01 Advancement Added
+- 02 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
