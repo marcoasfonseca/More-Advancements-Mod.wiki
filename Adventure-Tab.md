@@ -13,7 +13,8 @@
 | Splash Poison Potion | Challenge | **Fair Fight!** | Give to a Witch a Taste of Her Own Medicine! | Chills! | Kill a Witch using potions. Note: You only have to use a potion in the last hit to get this advancement. | - | 1.1.0 |
 | Recovery Compass | Challenge | **So Much Work For Nothing!?** | Defeat the Warden. | It Spreads | - | - | 1.1.0 |
 | Scaffolding | Goal | **Top of the World** | Place Scaffolding to the World Limit. | Adventure | - | - | 1.1.0 |
-| Paiting | Goal | **Haunted House!** | Follow the Woodland exploration map and find the Mansion. | Adventure | - | - | 1.1.0 |
+| Filled Map | Task | **Into the Forest!** | Buy a Woodland Exploration Map from a Villager. | Adventure | - | - | 1.2.0 - NOT RELEASED YET! |
+| Paiting | Goal | **Haunted House!** | Follow the Woodland exploration map and find the Mansion. | Into the Forest! | - | - | 1.1.0 |
 | Totem of Undying | Challenge | **Feeling Sick** | Kill an Evoker. | Haunted House! | - | - | 1.1.0 |
 | Zombie Head | Challenge | **Going Undercover!** | They Didn't See That Coming! | Good Hunt! | Kill each mob using their own head. | - | 1.2.0 - NOT RELEASED YET! |
 | Creeper Head | Challenge | **KABUM!** | Revenge is a Dish Best Served Cold. | Good Hunt! | Kill a Creeper with an explosion while using a Creeper head. | - | 1.2.0 - NOT RELEASED YET! |
