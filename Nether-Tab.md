@@ -8,3 +8,4 @@
 | Netherite Chestplate | Challenge | **Are You a God!?** | Equip a Full Netherite Armor with the Best Enchantments. | Cover Me in Debris | Equip a Netherite Armor with following enchantments at max level: *Thorns *Aqua Affinity *Mending *Unbreaking *Respiration *Protection *Swift Sneak *Soul Speed *Depth Strider *Feather Falling | - | 1.1.0 |
 | Potion of Fire Resistance | Goal | **This is Fine!** | Swim in Lava with Fire Resistance Effect. | Local Brewery | - | - | 1.1.0 |
 | Golden Axe | Goal | **Bully the Bully!** | Kill a Piglin Brute. | Local Brewery | - | - | 1.1.0 |
+| Ghast Spawn Egg | Challenge | **Now You Have Reasons to Cry!** | Kill 8 Ghasts in Different Ways. | Return to Sender | Kill Ghasts with: *Fireball *Explosion *lightning *potions *Tool *Trident *Bow *Crossbow | 1000pts fo XP and a Ghast Head | 1.2.0 |
