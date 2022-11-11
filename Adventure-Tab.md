@@ -9,6 +9,7 @@
 | Iron Block | Challenge | **You're Fired** | Kill an Iron Golem. | Hired Help | - | - | 1.0.0 |
 | Skeleton Skull | Challenge | **Good Hunt!** | Collect all Mob Heads. | Monster Hunter | Have each of these 4 mob heads: *Skeleton Skull *Wither Skeleton Skull *Zombie Head *Creeper Head  | - | 1.1.0 |
 | Emerald Block | Challenge | **Everyone Gets a Deal!** | Trade With All Professions. | What a Deal! | Trade with each of thease 14 villager professions: *Armorer *Butcher *Cartographer *Cleric *Farmer *Fisherman *Fletcher *Leatherworker *Librarian *Mason *Shepherd *Toolsmith *Weaponsmith *Wandering Trader | - | 1.1.0 |
+| Enchanted Emerald Block | Challenge | **Usual Costumer!** | Trade 100 times! | Everyone Gets a Deal! | - | - | 1.2.0 |
 | Cauldron | Goal | **Chills!** | Find a Witch Hut. | Adventure | - | - | 1.1.0 |
 | Splash Poison Potion | Challenge | **Fair Fight!** | Give to a Witch a Taste of Her Own Medicine! | Chills! | Kill a Witch using potions. Note: You only have to use a potion in the last hit to get this advancement. | - | 1.1.0 |
 | Recovery Compass | Challenge | **So Much Work For Nothing!?** | Defeat the Warden. | It Spreads | - | - | 1.1.0 |
@@ -16,6 +17,11 @@
 | Filled Map | Task | **Into the Forest!** | Buy a Woodland Exploration Map from a Villager. | Adventure | - | - | 1.2.0 - NOT RELEASED YET! |
 | Paiting | Goal | **Haunted House!** | Follow the Woodland exploration map and find the Mansion. | Into the Forest! | - | - | 1.1.0 |
 | Totem of Undying | Challenge | **Feeling Sick** | Kill an Evoker. | Haunted House! | - | - | 1.1.0 |
-| Zombie Head | Challenge | **Going Undercover!** | They Didn't See That Coming! | Good Hunt! | Kill each mob using their own head. | - | 1.2.0 - NOT RELEASED YET! |
-| Creeper Head | Challenge | **KABUM!** | Revenge is a Dish Best Served Cold. | Good Hunt! | Kill a Creeper with an explosion while using a Creeper head. | - | 1.2.0 - NOT RELEASED YET! |
-| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | Kill the Warden using a netherite axe enchanted with silk touch. | - | 1.2.0 - NOT RELEASED YET! |
+| Zombie Head | Challenge | **Going Undercover!** | They Didn't See That Coming! | Good Hunt! | Kill each mob using their own head. | - | 1.2.0 |
+| Creeper Head | Challenge | **KABUM!** | Revenge is a Dish Best Served Cold. | Good Hunt! | Kill a Creeper with an explosion while using a Creeper head. | - | 1.2.0 |
+| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | Kill the Warden using a netherite axe enchanted with silk touch. | - | 1.2.0 |
+| Hero of the Village Icon | Challenge | **The True Hero!** | Get Hero of the Village level 5. | Hero of the Village | - | - | 1.2.0 |
+| Enchanted Bell | Challenge | **I'm Everywhere!** | Defend every village types from a raid. | Hero of the Village | - | - | 1.2.0 |
+| Dark Oak Log | Goal | **The Enemy Base!** | Find an Outpost. | Voluntary Exile | - | - | 1.2.0 |
+| Armor Stand | Task | **Hang On!** | Use an armor stand to display an item. | Adventure | - | - | 1.2.0 |
+| Enchanted Armor Stand | Challenge | **A Real Museum!** | Display all 6 armor sets. | Hang On! | - | - | 1.2.0 |
