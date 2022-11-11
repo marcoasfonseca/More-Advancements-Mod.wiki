@@ -1,6 +1,6 @@
 # Husbandry Advancements
 
-- 13 Advancement Added
+- 14 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
@@ -18,3 +18,4 @@
 | Goat Horn | Challenge | **Horn All The Way!** | Get all 8 different Goat Horns. | Whatever Floats Your Goat! | - | 800pts of XP | 1.2.0 |
 | Enchanted Netherite Hoe | Challenge | **Conflicting Priorities** | Enchant a netherite hoe with all top enchantments. | Serious Dedication | Echant a Netherite hoe with following enchantments at max level: *Mending *Unbreaking *Silk Touch *Efficiency | 500pts of XP | 1.2.0 |
 | Cocoa Beans | Challenge | **Dirty Hands** | Get and Plant Every Natural Food Source. | A Seedy Place | Get and Plant the following: *Melon *Pumpkin *Carrots *Potatoes *Wheat *Beetroots *Sweet Berries *Glow Berries *Cocoa | 900pts of XP | 1.2.0 |
+| Egg | Goal | **Which came first?** | Throw an egg at a chicken. | Husbandry | - | - | 1.2.0 |
