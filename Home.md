@@ -5,7 +5,7 @@
 Is a mod that adds new advancements to Minecraft in order to challenge you through our the game!
 
 ***
-- More than 50 Advancements
+- More than 100 Advancements
 
 1. [Adventure Tab](https://github.com/marcoasfonseca/More-Advancements-Mod/wiki/Adventure-Tab)
 2. [Aquatic Adventure Tab](https://github.com/marcoasfonseca/More-Advancements-Mod/wiki/Aquatic-Adventure-Tab)
