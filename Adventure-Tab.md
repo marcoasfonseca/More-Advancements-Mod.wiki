@@ -25,3 +25,4 @@
 | Dark Oak Log | Goal | **The Enemy Base!** | Find an Outpost. | Voluntary Exile | - | - | 1.2.0 |
 | Armor Stand | Task | **Hang On!** | Use an armor stand to display an item. | Adventure | - | - | 1.2.0 |
 | Enchanted Armor Stand | Challenge | **A Real Museum!** | Display all 6 armor sets. | Hang On! | - | - | 1.2.0 |
+| Enchanted Elytra | Challenge | **Show-off!** | Display an Elytra. | Hang On! | - | - | 1.2.0 |
