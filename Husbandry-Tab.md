@@ -1,6 +1,6 @@
 # Husbandry Advancements
 
-- 14 Advancement Added
+- 16 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
@@ -19,3 +19,5 @@
 | Enchanted Netherite Hoe | Challenge | **Conflicting Priorities** | Enchant a netherite hoe with all top enchantments. | Serious Dedication | Echant a Netherite hoe with following enchantments at max level: *Mending *Unbreaking *Silk Touch *Efficiency | 500pts of XP | 1.2.0 |
 | Cocoa Beans | Challenge | **Dirty Hands** | Get and Plant Every Natural Food Source. | A Seedy Place | Get and Plant the following: *Melon *Pumpkin *Carrots *Potatoes *Wheat *Beetroots *Sweet Berries *Glow Berries *Cocoa | 900pts of XP | 1.2.0 |
 | Egg | Goal | **Which came first?** | Throw an egg at a chicken. | Husbandry | - | - | 1.2.0 |
+| Tropical Fish | Goal | **Fisherman!** | Catch the 4 fish types. | Fishy Business | You have to fish the 4 fish types: *Cod *Salmon *Tropical *Pufferfish | 400pts of XP | 1.2.0 |
+| Enchanted Fishing Rod | Challenge | **Patience is the Key!** | It will all be worth it! | Fisherman! | Fish 100 fishes. | 1000pts of XP and an enchanted fishing rod | 1.2.0 |
