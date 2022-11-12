@@ -1,6 +1,6 @@
 # Aquatic Adventure Advancements
 
-- 22 Advancement Added
+- 23 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
@@ -14,6 +14,7 @@
 | Conduit | Goal | **The True Sea Power** | Place and activate a conduit. | So Much Power! | - | - | 1.0.0 |
 | Filled Map | Task | **You Better Get a Boat!** | Get an Ocean Exploration Map Trading With a Villager. | Aquatic Adventure | - | - | 1.2.0 |
 | Prismarine Brick | Task | **Atlantis!?** | Follow the ocean exploration map and find an Ocean Monument! | You Better Get a Boat! | - | - | 1.0.0 |
+| Fishing Rod | Task | **Hard to Catch!** | You might need a bigger rod! | Atlantis!? | Use a fishing rod on a guardian. | - | 1.2.0 |
 | Guardian Spawn Egg | Task | **Too Thorny to Make Sushi** | Kill a Guardian. | Atlantis!? | - | - | 1.0.0 |
 | Guardian Head | Challenge | **Squid Alliance!** | Kill a Total of 50 Guardians. | Too Thorny to Make Sushi | - | 1000pts of XP and a Guardian Head | 1.2.0 |
 | Elder Guardian Spawn Egg | Goal | **Is there a Bigger one!?** | Kill an Elder Guardian. | Too Thorny to Make Sushi | - | - | 1.0.0 |
