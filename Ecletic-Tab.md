@@ -25,7 +25,7 @@
 | Music Disc "Mellohi" | Task | **Music Disc "Mellohi"** | Obtain the Music Disc "Mellohi" | Play it! | - | - | 1.0.0 |
 | Music Disc "Mellohi" | Task | **Mellohi** | Play the Music Disc "Mellohi" | Music Disc "Mellohi" | - | - | 1.0.0 |
 | Music Disc "Otherside" | Task | **Music Disc "Otherside"** | Obtain the Music Disc "Otherside" | Play it! | - | - | 1.0.0 |
-| Music Disc "Otherside" | Task | **Otherside** | Play the Music Disc "Otherside" | Music Disc "Otherside" | - | - | 1.0.0 |
+| Music Disc "Otherside" | Task | Adele!? | Play the Music Disc "Otherside" | Music Disc "Otherside" | - | - | 1.0.0 |
 | Music Disc "Pigstep" | Task | **Music Disc "Pigstep"** | Obtain the Music Disc "Pigstep" | Play it! | - | - | 1.0.0 |
 | Music Disc "Pigstep" | Task | **From another World** | Play the Music Disc "Pigstep" | Music Disc "Pigstep" | - | - | 1.0.0 |
 | Music Disc "Stal" | Task | **Music Disc "Stal"** | Obtain the Music Disc "Stal" | Play it! | - | - | 1.0.0 |
@@ -36,4 +36,6 @@
 | Music Disc "Wait" | Task | **Wait** | Play the Music Disc "Wait" | Music Disc "Wait" | - | - | 1.0.0 |
 | Music Disc "Ward" | Task | **Music Disc "Ward"** | Obtain the Music Disc "Ward" | Play it! | - | - | 1.0.0 |
 | Music Disc "Ward" | Task | **Ward** | Play the Music Disc "Ward" | Music Disc "Ward" | - | - | 1.0.0 |
+| Music Disc "Relic" | Task | **Music Disc "Relic"** | Obtain the Music Disc "Relic" | Play it! | - | - | 1.3.0 |
+| Music Disc "Relic" | Task | **Relic** | Play the Music Disc "Relic" | Music Disc "Relic" | - | - | 1.3.0 |
 | Jukebox | Challenge | **Ecletic** | You have listen to every music disc! | Play it! | - | - | 1.0.0 |
