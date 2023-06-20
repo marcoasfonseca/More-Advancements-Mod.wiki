@@ -1,6 +1,6 @@
 # Ecletic Advancements
 
-- 32 Advancement Added
+- 34 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| reward | Mod Version |
