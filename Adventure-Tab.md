@@ -1,6 +1,6 @@
 # Adventure Advancements
 
-- 21 Advancement Added
+- 29 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
