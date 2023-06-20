@@ -1,6 +1,6 @@
 # Nether Advancements
 
-- 04 Advancement Added
+- 06 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
