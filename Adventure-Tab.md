@@ -26,3 +26,11 @@
 | Armor Stand | Task | **Hang On!** | Use an armor stand to display an item. | Adventure | - | - | 1.2.0 |
 | Enchanted Armor Stand | Challenge | **A Real Museum!** | Display all 6 armor sets. | Hang On! | - | - | 1.2.0 |
 | Enchanted Elytra | Challenge | **Show-off!** | Display an Elytra. | Hang On! | - | - | 1.2.0 |
+| Power Snow Bucket | Task | **Fluffy!** | Fill a bucket with powder snow. | Light as a Rabbit | - | - | 1.3.0 |
+| Sand | Task | **Dry Trails** | Hope you brought some water! | Adventure | Enter a desert | - | 1.3.0 |
+| Chiseled Sandstone | Task | **Alien Work of Art!** | Go inside a desert temple. | Dry Trails! | - | - | 1.3.0 |
+| Chest | Task | **Disturbing the Ancestors!** | Be brave enough to steal the riches of the dead. | Alien Work of Art! | Open a desert temple chest. | - | 1.3.0 |
+| TNT | Challenge | **Indiana Jones!?** | You better run! | Alien Work of Art! | Activate the trap inside the desert temple | - | 1.3.0 |
+| Saddle | Task | **Desert Taxi** | Ride a camel. | Dry Trails | - | - | 1.3.0 |
+| Cactus | Challenge | **Endurance Mode!** | Take a camel out of is confort zone. | Desert Taxi | Take a camel to a snowy biome. | - | 1.3.0 |
+| Pottery Sherd | Challenge | **All Story Uncovered** | Collect all pottery sherds. | Respecting the Remnants | - | - | 1.3.0 |
