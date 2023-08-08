@@ -1,6 +1,6 @@
 # Aquatic Adventure Advancements
 
-- 23 Advancement Added
+- 30 Advancement Added
 
 ***
 | Icon | Type | Advancement | In-game description | Parent | Actual requirements (if different)| Reward | Mod Version |
@@ -28,3 +28,10 @@
 | Turtle Egg | Task | **Everyone Needs Some Love.** | Breed Two Turtles. | Aquatic Adventure | - | - | 1.0.0 |
 | Scute | Task | **They Grow Up So Fast!** | See a Baby Turtle Grow Up and Changing it's Scute. | Everyone Needs Some Love. | Get a Turtle Scute. | - | 1.0.0 |
 | Turtle Shell | Challenge | **Fashion!** | Craft a Turtle Helmet. | They Grow Up So Fast! | - | - | 1.0.0 |
+| Tide Armor Trim Smithing Template | Goal | **Tides** | Find a Tide Armor Trim Smithing Template. | Is there a Bigger one!? | - | - | 1.3.0 |
+| Mossy Stone Bricks | Task | **Sunken Past** | Find an Ocean Ruin. | Aquatic Adventure | - | - | 1.3.0 |
+| Prismarine Crystals | Task | **Aqua Avenger** | Kill a Drowned. | Sunken Past | - | - | 1.3.0 |
+| Shield | Goal | **Good Try!** | Use a shield to block a thrown trident. | Aqua Avenger | - | - | 1.3.0 |
+| Nautilus Shell | Goal | **Is it Empty!?** | Get a nautilus shell from a drowned. | Aqua Avenger | - | - | 1.3.0 |
+| Fishing Rod | Goal | **Fishing Partner** | While holding a fishing rod get in a boat with a drowned holding a fishing rod. | Sunken Past | - | - | 1.3.0 |
+| Chest | Goal | **Cleaning the Oceans** | Loot an ocean ruin. | Sunken Past | - | - | 1.3.0 |
