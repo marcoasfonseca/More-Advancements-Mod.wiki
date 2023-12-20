@@ -35,3 +35,5 @@
 | Saddle | Task | **Desert Taxi** | Ride a camel. | Dry Trails | - | - | 1.3.0 |
 | Cactus | Challenge | **Endurance Mode!** | Take a camel out of is confort zone. | Desert Taxi | Take a camel to a snowy biome. | - | 1.3.0 |
 | Pottery Sherd | Challenge | **All Story Uncovered** | Collect all pottery sherds. | Respecting the Remnants | - | - | 1.3.0 |
+| Spyglass | Task | **Is it an Angel?** | Loot at a Allay through a Spyglass. | Is it a plane? | - | - | 1.4.0 |
+| Spyglass | Challenge | **Biologist!** | You have investigated all the creatures through a spyglass. | Is it an Angel? | - | - | 1.4.0 |
