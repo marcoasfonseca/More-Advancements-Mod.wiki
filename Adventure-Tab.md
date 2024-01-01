@@ -20,7 +20,7 @@
 | Totem of Undying | Challenge | **Feeling Sick** | Kill an Evoker. | Haunted House! | - | - | 1.1.0 |
 | Zombie Head | Challenge | **Going Undercover!** | They Didn't See That Coming! | Good Hunt! | Kill each mob using their own head. | - | 1.2.0 |
 | Creeper Head | Challenge | **KABUM!** | Revenge is a Dish Best Served Cold. | Good Hunt! | Kill a Creeper with an explosion while using a Creeper head. | - | 1.2.0 |
-| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | Kill the Warden using a netherite axe enchanted with silk touch. | - | 1.2.0 |
+| Netherite Axe | Challenge | **Off With His Head!** | Decapitate the Warden. | So Much Work For Nothing!? | Kill the Warden using a netherite axe enchanted with silk touch. | Warden head | 1.2.0 |
 | Hero of the Village Icon | Challenge | **The True Hero!** | Get Hero of the Village level 5. | Hero of the Village | - | - | 1.2.0 |
 | Enchanted Bell | Challenge | **I'm Everywhere!** | Defend every village types from a raid. | Hero of the Village | - | - | 1.2.0 |
 | Dark Oak Log | Goal | **The Enemy Base!** | Find an Outpost. | Voluntary Exile | - | - | 1.2.0 |
